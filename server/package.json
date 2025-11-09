@@ -1,0 +1,19 @@
+{
+  "name": "conversai-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend server for ConversAI Local Chatbot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["chatbot", "ollama", "local-ai"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
+
